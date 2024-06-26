@@ -12,7 +12,7 @@ To the best of my knowledge, It is simple. You just need to use two line of code
 
 You can know how to use is by some examples.
 
-- example
+- example (https://velog.io/@7cmdehdrb/PublisherAndSubscriber)
 
 ```
 #!/usr/bin/python
