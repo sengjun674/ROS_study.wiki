@@ -1,0 +1,20 @@
+# What is Publisher and Subscriber?
+
+Publisher and Subscriber are classes of ROS(Robot Operating System) for sending and receiving message, especially topic.
+
+By using both classes, you can make files to communicate with topic.
+
+(Actually, I don't know other ways like Service and Action, so maybe other ways also use the same classes... Anyway, in this page I deal only topic.)
+
+# How to use them?``
+
+To the best of my knowledge, It is simple. You just need to use two line of code for sending and receiving message.
+
+> `rospy.Pulisher(topic_name, msg_class, queue_size=None)`
+> `rospy.Subscriber(topic_name, msg_class, callback=None, queue_size=None)`
+
+There are other optional arguments. You can find them on documents.
+
+> https://docs.ros.org/en/melodic/api/rospy/html/rospy.topics.Publisher-class.html
+> https://docs.ros.org/en/melodic/api/rospy/html/rospy.topics.Subscriber-class.html
+
